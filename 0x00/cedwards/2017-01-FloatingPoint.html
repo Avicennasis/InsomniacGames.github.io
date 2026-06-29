@@ -127,7 +127,7 @@
 <p>Because of the <em>hidden bit</em> (2<sup>0</sup> = 1), we have lost precision between zero and the next smallest representable number. You can see this by looking at the distance between each of the numbers in the sequence. As shown above, the distance between zero and the next smallest number is larger than the distance between the smallest non-zero number and the next one. This gap is called the <em>hole at zero</em>. It means that there is less accuracy in the numeric representations near zero.</p>
 <h2 id="denormals">Denormals</h2>
 <p>The IEEE standard fills in the <em>hole at zero</em> by reserving another special case. It allows for storing some values that are not normalized. These are called <em>denormals</em>. Since these numbers are not normalized, the <em>hidden bit</em> is assumed to be zero for these numbers instead of one.</p>
-<p><em>Denormals</em> are indicated by values would appear to have an exponent of 127, but they now have a special meaning. Normally, an exponent of all zero bits would be caluclated as:</p>
+<p><em>Denormals</em> are indicated by values would appear to have an exponent of 127, but they now have a special meaning. Normally, an exponent of all zero bits would be calculated as:</p>
 <p>e = 0 - 127 = -127.</p>
 <p>But the special meaning in the standard stipulates that the exponent is actually assigned to -126.</p>
 <table>

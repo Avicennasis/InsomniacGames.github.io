@@ -30,7 +30,7 @@
   });
 </script>
 <h1 id="gaussianelimination">Gaussian Elimination</h1>
-<p>A system of linear equations can be solved using augmented matrices and a process called Gaussian Elimination. If you have a linear system of equations, an <em>augmented matrix</em> is created by taking each equation and placing the coeffcients and result into a single row in a matrix.</p>
+<p>A system of linear equations can be solved using augmented matrices and a process called Gaussian Elimination. If you have a linear system of equations, an <em>augmented matrix</em> is created by taking each equation and placing the coefficients and result into a single row in a matrix.</p>
 <p>For example, if you have this system of linear equations: $$4x + 14y + 12z = 26$$ $$-6x - 17y - 11z = -55$$ $$x + 3y + 2z = 8$$</p>
 <p>The augmented matrix would be: $$ \left[\begin{array}{rrr|r} 4 &amp; 14 &amp; 12 &amp; 26 \\ -6 &amp; -17 &amp; -11 &amp; -55 \\ 1 &amp; 3 &amp; 2 &amp; 8 \end{array}\right] $$</p>
 <p>The goal is to do a series of operations on the augmented matrix that convert it into <em>reduced row echelon form</em>. In this form, the diagonals of the matrix are $1$ and zeroes are found below the diagonal. $$ \left[\begin{array}{rrr|r} 1 &amp; a_1 &amp; a_2 &amp; b_0 \\ 0 &amp; 1 &amp; a_5 &amp; b_1 \\ 0 &amp; 0 &amp; 1 &amp; b_2 \end{array}\right] $$</p>
